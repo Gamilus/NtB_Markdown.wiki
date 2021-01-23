@@ -13,7 +13,7 @@ Friends are kinda a new feature on NtB. You can *Follow* anyone, but people gott
 
 ## Saved Posts
 User posts have a paperclip icon button that you can click. \<insert screenshot\> This saves the post so that you can find it quickly here later! That's it!
-![favorite](../../blob/main/imgs/saved_post.png?raw=true)
+![favorite](../blob/main/imgs/saved_post.png?raw=true)
 
 ## My Activity
 Pretty self explanatory
@@ -21,7 +21,7 @@ Pretty self explanatory
 ## Favorites
 It's just like Saved Posts, but for Articles ... Man, some of these are *GOLD*
 
-![favorite](../../blob/main/imgs/favorite.png?raw=true)
+![favorite](../blob/main/imgs/favorite.png?raw=true)
 
 
 ## Settings
