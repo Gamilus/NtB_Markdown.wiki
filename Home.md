@@ -1,5 +1,5 @@
 # Live Your Most Bee Life Now!
-Welcome to the Wiki For NotTheBee.com Here you'll find a rundown of how to use the site!
+Welcome to the Wiki For [NotTheBee.com](https://www.notthebee.com)! You've found a great place for Christians to hang out on the series of tubes. We're kinda like twitter, but without a bunch of left-wing anti-anything-not-hard-line-democrat screeching troll. Here you'll find a rundown of how to use the site! Click on the headers for more info!
 
 ## The Basics
 Look at the top of the page. See that bar going across the top with some words and buttons? That is where you'll find the major parts and features of NtB: [News Articles](#news-articles), [Social](#social), [Groups](#groups), [Profiles](#profiles), a [Shop](#shop), [Search](#search), [Notifications](#notifications), and the [Content Menu](#content-menu).
@@ -15,7 +15,10 @@ Groups on NtB allow you to have a space to talk about topics. We've got all kind
 
 ## [Profiles](Profiles)
 Aight, you probably already realized it when you were signing up but, yes *YOU* get a profile \<insert Oprah gif>. There's a description of yourself with the funny name that you change every 31.4159 hours, a list of all the glorious groups you've joined, your past posts/comments/mentions, and the groups that you've created!
-  
+
+## [Shop](Shop)
+Wait, NtB has *SWAG*?! Yeah-boiiiiii! Just a heads up, we've found the shirts tend to be a size too small. But otherwise everything is great!
+
 ## [Search](Search)
 Do I *really* need to spell this out? Type some thing in there and it'll seach for articles or users that match
 
