@@ -19,6 +19,7 @@ Pretty self explanatory
 
 ## Favorites
 It's just like Saved Posts, but for Articles ... Man, some of these are *GOLD*
+![](blob/main/imgs/favorite.png)
 
 
 ## Settings
