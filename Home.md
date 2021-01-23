@@ -1,7 +1,9 @@
 # Live Your Most Bee Life Now!
-Welcome to the Wiki For [NotTheBee.com](https://www.notthebee.com)! You've found a great place for Christians to hang out on the series of tubes. We're kinda like twitter, but without a bunch of left-wing anti-anything-not-hard-line-democrat screeching troll. Here you'll find a rundown of how to use the site! Click on the headers for more info!
+Welcome to the Wiki For [NotTheBee.com](https://www.notthebee.com)! You've found a great place for Christians to hang out on the series of tubes. We're kinda like twitter, but without a bunch of left-wing anti-anything-not-hard-line-democrat screeching trolls. Here you'll find a rundown of how to use the platform!
 
 ![not the bees](https://media.giphy.com/media/2jukgZs1AECkGNxAL2/giphy.gif)
+
+Click on the section headers for more info!
 
 ## The Basics
 Look at the top of the page. See that bar going across the top with some words and buttons? That is where you'll find the major parts and features of NtB: [News Articles](#news-articles), [Social](#social), [Groups](#groups), [Profiles](#profiles), a [Shop](#shop), [Search](#search), [Notifications](#notifications), and the [Content Menu](#content-menu).
