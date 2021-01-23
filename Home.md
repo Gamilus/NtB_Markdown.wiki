@@ -16,7 +16,7 @@ Groups on NtB allow you to have a space to talk about topics. We've got all kind
 ## [Profiles](Profiles)
 Aight, you probably already realized it when you were signing up but, yes *YOU* get a profile \<insert Oprah gif>. There's a description of yourself with the funny name that you change every 31.4159 hours, a list of all the glorious groups you've joined, your past posts/comments/mentions, and the groups that you've created!
 
-## [Shop](Feature:-Shop)
+## [Shop](Shop)
 Wait, NtB has *SWAG*?! Yeah-boiiiiii! Just a heads up, we've found the shirts tend to be a size too small. But otherwise everything is great!
 
 ## [Search](Search)
@@ -25,5 +25,5 @@ Do I *really* need to spell this out? Type some thing in there and it'll seach f
 ## [Notifications](Notifications)
 K, this should be pretty obvious like everything else so far on this suuuper quick overview. Is a bell icon. If you see a red dot, it means you have a notification! Hooray! Read here for more info about how the Notification system works, and how you can use it to filter through the fluff to get some real meat 'n taters. \<insert gollum GIF>
   
-## [Content Menu](Feature\:-Content-Menu)
+## [Content Menu](Content-Menu)
 Here's where you can get to some less obvious things with NtB, like changing your user settings. The first few item's we've already covered briefly. But there's a few more
