@@ -16,7 +16,7 @@ Groups on NtB allow you to have a space to talk about topics. We've got all kind
 ## [Profiles](Profiles)
 Aight, you probably already realized it when you were signing up but, yes *YOU* get a profile \<insert Oprah gif>. There's a description of yourself with the funny name that you change every 31.4159 hours, a list of all the glorious groups you've joined, your past posts/comments/mentions, and the groups that you've created!
 
-## [Shop](Feature\:-Shop)
+## [Shop](Shop)
 Wait, NtB has *SWAG*?! Yeah-boiiiiii! Just a heads up, we've found the shirts tend to be a size too small. But otherwise everything is great!
 
 ## [Search](Search)
