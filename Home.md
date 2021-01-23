@@ -9,10 +9,9 @@ Look at the top of the page. See that bar going across the top with some words a
 ![favorite](../blob/main/imgs/header.png?raw=true)
 
 ### [News Articles](News)
-This is the public face of Not the Bee. Here you will find articles written by supremely witty authors about *real* new that just seems like it aught to be a [Babylon Bee](https://www.babylonbee.com) article.
+This is the public face of Not the Bee. If you don't subscribe then this is alllll ya get. Here you will find articles written by supremely witty authors about *real* new that just seems like it aught to be a [Babylon Bee](https://www.babylonbee.com) article.
 
-
-
+![trump fake news](https://media.giphy.com/media/3NbTERnmPrcoE/giphy.gif)
 ### [Social](Social)
 On the Social tab of NtB you'll find posts from other members of NtB! You're welcome to post as well, but, please do try to keep it family friendly. If you've got an awesome meme with some naughty words. Maybe blur them out first and cover them with [\[Flowerbed\]](Memes-Flowerbed). If you're posting a video, please be sure to give a Flowerbed warning
 
@@ -33,6 +32,8 @@ Wait, NtB has *SWAG*?! Yeah-boiiiiii! Just a heads up, we've found the shirts te
 
 ### [Search](Search)
 Do I *really* need to spell this out? Type some thing in there and it'll seach for articles or users that match
+
+![favorite](../blob/main/imgs/search.png?raw=true)
 
 ### [Notifications](Notifications)
 K, this should be pretty obvious like everything else so far on this suuuper quick overview. Is a bell icon. If you see a red dot, it means you have a notification! Hooray! Read here for more info about how the Notification system works, and how you can use it to filter through the fluff to get some real meat 'n taters.
